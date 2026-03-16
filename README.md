@@ -78,6 +78,14 @@ This app can be deployed to Streamlit Community Cloud, but there are tradeoffs:
 - Ollama local inference will not be available
 - you would need cloud model keys configured in Streamlit secrets
 
+Use these deployment settings in Streamlit Community Cloud:
+
+- Repository: `Springiseatingmomos/Codesens-ai-chatbot`
+- Branch: `main`
+- Main file path: `app.py`
+
+The app now reads top-level Streamlit secrets as environment variables, so add your keys in the app's Secrets settings instead of relying on a local `.env` file.
+
 For a cloud deployment, the simplest approach is:
 
 1. disable Ollama as the primary dependency
