@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+venv/
+.venv/
+chroma_db/
+.streamlit/secrets.toml
+*.log
+*.sqlite3
+tmp_*.txt
+probe_*.txt
+_*.txt
+_*.py
+

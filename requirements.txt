@@ -1,0 +1,10 @@
+streamlit
+pypdf
+pillow
+pytesseract
+python-dotenv
+requests
+langsmith
+openai
+chromadb
+ddgs
